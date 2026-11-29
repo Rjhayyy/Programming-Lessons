@@ -1,0 +1,8 @@
+11/29/2026
+
+Learned While loops
+Built Guessing Game using While loops
+Build Car Simulation using While loops, Booleans, Conditionals, State Management
+
+Total session hours: 1 hour 30 minutes
+Minutes of Video watched and learned: 20 Minutes
