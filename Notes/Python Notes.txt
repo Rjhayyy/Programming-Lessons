@@ -12,6 +12,8 @@ boolean - True or False
 sep=" " - puts on a new line per string or comma. (Line depends on what value is inside the quotes, could be \n or other stuff)
 difference between , and +
 in , it automatically puts a space after the seperator, while in + there's no space so u have to manually make a space
+
+end="" - Does not put on a new line per print()
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 Type Conversion
 
@@ -77,3 +79,13 @@ Loops
 While loop - Runs until a certain condition is met 
 Break - Ends the while loop without needing to meet the conditions
 else - can be used on while loops, not just if statements
+
+For loop - Will loop until all items in an array is shown
+
+Nested Loops - Loops inside a loops
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Lists(Arrays)
+
+print(names[2:4]) - names is the list variable_name, starts from value 2 and ends with value 4, if no end is print such as [2:] it will start at 2 until the end of list
+
+
