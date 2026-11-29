@@ -2,8 +2,20 @@
 
 ## About
 My personal programming learning journey.
+Here you can see all my Notes and My progress each day
+You can also see how much time I spent each day and the mini projects I've Built each day
+
 
 ## Goals
-- Learn Python
-- Learn Git and GitHub
+- Learn Python (In Progress)
+- Learn HTML, CSS, Javascript
+- Learn SQL
+- Learn PostgreSQL
+- Learn FastAPI
+- Learn SQLAlchemy
+- Learn React
+- Learn Docker
 - Become a Full-Stack Developer
+
+## Achieved
+- Learned Git and Github
