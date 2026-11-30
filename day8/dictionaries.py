@@ -27,7 +27,6 @@ phone = input("Phone: ")
 
 for digit in phone:
     print(numbers.get(digit), end=" ")
-else:
-    print("Entered a not valid digit")
+
 
 
