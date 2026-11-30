@@ -87,5 +87,24 @@ Nested Loops - Loops inside a loops
 Lists(Arrays)
 
 print(names[2:4]) - names is the list variable_name, starts from value 2 and ends with value 4, if no end is print such as [2:] it will start at 2 until the end of list
+lists - Stores multiple value in a single variable
+2d lists -  an advanced list that can contain different value in a single variable
 
+List Methods
 
+var_name.append - Inserts a value at the end of the list
+var_name.insert - Inserts a value at whatever position of the list you want
+var_name.remove - removes a value from the list
+var_name.clear - clears the list
+var_name.pop - removes the end number of the list
+print(var_name.index(5)) - prints a specific index value
+print(var_name.count(4)) - prints the total amount of a specific value in a list
+var_name.sort() - Sorts the list in ascending order
+var_name.reverse() - Sorts the list in descending order
+var_name2 = var_name.copy() - Copies a list
+
+in - a method to check whether a value exist inside a method, returns a boolean value
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Tuples - same as list but its something you cant edit using append or  pop or remove
+count and index only works
+unpacking - used to assign different variables in a single list/tuples | So it looks more readable and faster
