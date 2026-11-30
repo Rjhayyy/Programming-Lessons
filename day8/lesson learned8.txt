@@ -1,0 +1,13 @@
+11/30/2026
+
+Improved Problem Solving Skills
+Solved FizzBuzz
+Solved Removing Duplications in Lists
+Learned Dictionaries
+Learned 2d Lists
+Learned List Methods
+Learned Tuples
+
+
+Total session hours: 1 Hour 40 Minutes
+Minutes of Video watched and learned: 26 Minutes
