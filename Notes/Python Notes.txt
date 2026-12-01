@@ -1,110 +1,263 @@
-variables - store data inside them with an identifier
+# PYTHON NOTES
+
+---
+
+## Variables
+- Store data using an identifier (variable name).
+
 price = 10
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Data Types
 
-string - represent texts or a sequence of characters
-int - whole numbers
-float - around 7 decimal places
-double - around 15 decimal places
-boolean - True or False
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-sep=" " - puts on a new line per string or comma. (Line depends on what value is inside the quotes, could be \n or other stuff)
-difference between , and +
-in , it automatically puts a space after the seperator, while in + there's no space so u have to manually make a space
+## Data Types
+- str – Text
+- int – Whole numbers
+- float – Decimal numbers
+- bool – True or False
 
-end="" - Does not put on a new line per print()
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Type Conversion
+## Print()
+- print() – Displays output.
+- sep – Separates multiple values. Default: " "
+- end – Determines what comes after the output. Default: "\n"
 
-So basically if you ask for an input, its stored as a string, so what if you ask a number? you need to convert that data type by using
-int(variable_name) #THIS IS FOR WHOLE NUMBERS
-double(variable_name) #FOR DECIMAL PLACES, CAN ALSO USE FLOAT
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-String Methods
+print("Hello", "World", sep="-")
+print("Hello", end=" ")
 
-(len(var_name)) - for measuring length of a string, useful for limiting user input and whatnot
+## Type Conversion
+- int() – Converts to integer.
+- float() – Converts to float.
+- str() – Converts to string.
+- bool() – Converts to boolean.
+- input() – Always returns a string.
 
-var_name.upper() - Forces an Uppercase Result
-var_name.lower() - Forces a Lowercase Result
-var_name.find('Insert str here') - Finds if a character exists on a string. returns a -1 if not found #Finds the index, while in returns the boolean value
-var_name.replace("Insert what you want replaced", "Insert replacement u want to show") - Replacing a specific word
-"specific word" in var_name - Finds a specific word in the variable and returns a Boolean Value (True or False) #Case sensitive btw 
-var_name.title() - Makes every first Letter of every word Capital
-var_name.capitalize() - Makes only the first Letter capital not every word
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Arithmetic Operators
-#Every programming languages follow the PEMDAS rule
+## String Methods
+- len(string) – Returns number of characters.
+- .upper() – Uppercase.
+- .lower() – Lowercase.
+- .find(value) – Returns index, or -1 if not found.
+- .replace(old, new) – Replaces text.
+- .title() – Capitalizes each word.
+- .capitalize() – Capitalizes the first character.
+- in – Checks if a value exists in a string.
 
-+ = addition
-- = Subtraction
-* = Multiplication
-/ = Division
-% = Modulo (division with remainder)
-** = Exponent (Power)
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Math Functions
+## Arithmetic Operators
+- + Addition
+- - Subtraction
+- * Multiplication
+- / Division
+- // Floor division
+- % Modulo (remainder)
+- ** Exponentiation (power)
 
-round(value) - Round Off decimals, Returns an int
-abs(value) - Returns the absolute Value (even negative Numbers will return as positive)
+## Math Functions
+round(number)
+abs(number)
 
-import math #its math Module
-math.ceil(value) - Rounds off to the highest decimal
-math.floor(value) - Rounds off to the lowest decimal
-https://docs.python.org/3/library/math.html #more info about math module
+import math
+math.ceil(number)
+math.floor(number)
 
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= 
-If Statements
+- round() – Rounds a number.
+- abs() – Absolute value.
+- ceil() – Rounds up.
+- floor() – Rounds down.
 
-if - First option
-elif - else if
-else - final option
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Logical Operators
+## If Statements
+if condition:
+    # Code
+elif condition:
+    # Code
+else:
+    # Code
 
-And - Both should be True
-Or - atleast one should be True
-Not - Returns a False value into false
+## Logical Operators
+- and – Both conditions must be true.
+- or – At least one condition must be true.
+- not – Reverses the truth value.
 
-Comparsion Operators
-> - Greater Than
-< - Less Than
-== - Equals
-!= - Not Equal
->= - Greater Than or Equal to
-<= - Less than equal to
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Loops
+## Comparison Operators
+- > Greater than
+- < Less than
+- >= Greater than or equal
+- <= Less than or equal
+- == Equal to
+- != Not equal to
 
-While loop - Runs until a certain condition is met 
-Break - Ends the while loop without needing to meet the conditions
-else - can be used on while loops, not just if statements
+## Loops
 
-For loop - Will loop until all items in an array is shown
+### While Loop
+while condition:
+    # Code
 
-Nested Loops - Loops inside a loops
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Lists(Arrays)
+- Repeats while the condition is True.
 
-print(names[2:4]) - names is the list variable_name, starts from value 2 and ends with value 4, if no end is print such as [2:] it will start at 2 until the end of list
-lists - Stores multiple value in a single variable
-2d lists -  an advanced list that can contain different value in a single variable
+### For Loop
+for item in iterable:
+    # Code
 
-List Methods
+- Iterates through items in an iterable.
 
-var_name.append - Inserts a value at the end of the list
-var_name.insert - Inserts a value at whatever position of the list you want
-var_name.remove - removes a value from the list
-var_name.clear - clears the list
-var_name.pop - removes the end number of the list
-print(var_name.index(5)) - prints a specific index value
-print(var_name.count(4)) - prints the total amount of a specific value in a list
-var_name.sort() - Sorts the list in ascending order
-var_name.reverse() - Sorts the list in descending order
-var_name2 = var_name.copy() - Copies a list
+### Nested Loops
+- A loop inside another loop.
 
-in - a method to check whether a value exist inside a method, returns a boolean value
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-Tuples - same as list but its something you cant edit using append or  pop or remove
-count and index only works
-unpacking - used to assign different variables in a single list/tuples | So it looks more readable and faster
+### Break
+break
+
+- Exits the loop.
+
+### Loop Else
+for item in iterable:
+    # Code
+else:
+    # Code
+
+- Runs if the loop finishes normally without break.
+
+## Lists
+- Store multiple values.
+- Ordered and mutable.
+- Use [].
+
+numbers = [1, 2, 3, 4, 5]
+
+### List Indexing & Slicing
+- numbers[0] – First item.
+- numbers[-1] – Last item.
+- numbers[2:4] – Index 2 up to, but not including, 4.
+- numbers[2:] – Index 2 to the end.
+- numbers[:4] – Beginning up to index 4.
+- numbers[::-1] – Reverses the list.
+
+### List Methods
+numbers.append(value)
+numbers.insert(index, value)
+numbers.remove(value)
+numbers.pop()
+numbers.clear()
+numbers.index(value)
+numbers.count(value)
+numbers.sort()
+numbers.reverse()
+numbers.copy()
+
+- append() – Adds item at the end.
+- insert() – Adds item at a specific index.
+- remove() – Removes first matching value.
+- pop() – Removes and returns an item.
+- clear() – Removes all items.
+- index() – Returns the first matching index.
+- count() – Counts matching values.
+- sort() – Sorts in ascending order by default.
+- reverse() – Reverses current order.
+- copy() – Creates a shallow copy.
+
+### Membership Operator
+value in list
+value not in list
+
+- Checks whether a value exists in a list.
+
+### 2D Lists
+- A list containing other lists.
+- Access using list[row][column].
+
+## Tuples
+- Similar to lists, but immutable (cannot be changed).
+- Use ().
+
+numbers = (1, 2, 3)
+
+### Tuple Methods
+- .count(value) – Counts matching values.
+- .index(value) – Returns the first matching index.
+
+### Unpacking
+- Assigns iterable values to separate variables.
+
+x, y = (10, 20)
+
+## Functions
+- Reusable blocks of code.
+- Parameters receive values.
+- Arguments are values passed when calling a function.
+- return sends a value back to the caller.
+- Variables created inside a function are local to that function.
+
+def function_name(parameters):
+    # Code
+    return value
+
+function_name(arguments)
+
+### Keyword Arguments
+- Specify values using parameter names.
+
+function_name(name="Rjhay", age=22)
+
+## Exception Handling
+
+try:
+    # Code that might cause an error
+except ValueError:
+    # Handle the error
+finally:
+    # Runs whether an error occurs or not
+
+- try – Executes code that might raise an error.
+- except – Handles matching errors.
+- finally – Runs regardless of whether an error occurred.
+
+## Object-Oriented Programming (OOP)
+
+### Functions
+- Reusable blocks of code.
+
+### Classes
+- Blueprints used to create objects.
+
+class ClassName:
+    # Attributes and methods
+
+### Objects
+- Instances created from a class.
+
+object_name = ClassName()
+
+### Attributes
+- Data associated with an object or class.
+
+self.name
+self.age
+
+### __init__()
+- Automatically runs when an object is created.
+- Commonly used to initialize attributes.
+
+def __init__(self, name):
+    self.name = name
+
+### Methods
+- Functions defined inside a class.
+
+def introduce(self):
+    print(self.name)
+
+### self
+- Refers to the current object.
+- Used to access its attributes and methods.
+
+---
+
+Modules - Stores most of the Classes
+Packages - Stores most of the Modules
+
+
+---
+## Useful Built-in Functions
+- len() – Number of items.
+- type() – Returns data type.
+- range() – Generates a sequence of numbers.
+- sum() – Adds values.
+- max() – Largest value.
+- min() – Smallest value.
+- sorted() – Returns a sorted list.
+- enumerate() – Provides index and value when looping.
+- zip() – Combines items from multiple iterables.
