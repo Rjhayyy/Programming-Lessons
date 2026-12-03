@@ -8,8 +8,8 @@ You can also see how much time I spent each day and the mini projects I've Built
 
 
 ## Goals
-- Learn Python (In Progress)
-- Learn HTML, CSS, Javascript
+- Learn HTML and CSS(In Progress)
+- Learn Javascript
 - Learn SQL
 - Learn PostgreSQL
 - Learn FastAPI
@@ -20,3 +20,4 @@ You can also see how much time I spent each day and the mini projects I've Built
 
 ## Achieved
 - Learned Git and Github
+- Learned Python
