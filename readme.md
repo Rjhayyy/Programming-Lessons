@@ -8,7 +8,7 @@ You can also see how much time I spent each day and the mini projects I've Built
 
 
 ## Goals
-- Learn HTML and CSS(In Progress)
+- Learn HTML and CSS (In Progress)
 - Learn Javascript
 - Learn SQL
 - Learn PostgreSQL
