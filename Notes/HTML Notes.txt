@@ -1,0 +1,76 @@
+<!DOCTYPE html> = Specifies what document we are working on
+Head = Means we are working at the top of the website
+Body = working on the body(?)
+title = the tab name on the top
+Title Icon(favicon) - recommended size is 96px x 96px
+h1 - Header 1 can run until h5?
+
+<!-- Comment -->
+
+hyperlink = a link a user can follow by clicking a text or a button
+<a href="link">Message here</a> - "a" tags, syntax used for hyperlinks 
+a tags - can use title="Hi" so you can add a tool tip when u hover, also target="_blank" so it opens a new tab
+
+<img src="image directory"> - inserts image
+alt="Message here" - if an image doesnt show, it will show this instead, also works for image to voice
+
+target="_blank" - opens a new tab when clicking an href
+
+<audio control>
+    <source src="Audio directory">
+</audio> - Inserts audio
+
+<video control>
+    <source src="Video directory">
+</video> - Inserts video
+
+audio/video controls - autoplay muted loop
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Text Formatting
+
+<b>bold</b>
+<i>italic</i>
+<u>underlined</u>
+<del>delete like line?</del>
+<big>big</big>
+<small>small</small>
+<sub>subscript</sub>
+<sup>superscript</sup>
+<tt>monospace</tt>
+<mark>highlight</mark>
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+<span>Follows the line, used to style specific words or phrases</span>
+<div>A literal section of the webpage, like a container</div>
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Lists
+
+<ul>
+    <li>Unordered List</li>
+    <li>This is buttoned Lists</li>
+</ul>
+
+Ordered List
+  <ol>
+    <li>Hi</li>
+    <li>Im an ordered list</li>
+    <li>I am Numbered list</li>
+  </ol>
+
+Description List
+<dl>
+    <dt>Item</dt>
+    <dd>Description here</dd>
+</dl>
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Tables
+
+<table border="1">
+    <tr>
+    <th>This means table header</th>
+    </tr>
+
+    <tr>
+    <td>This means table data</td>
+    </tr>
+</table>
