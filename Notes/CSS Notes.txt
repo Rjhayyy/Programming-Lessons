@@ -1,0 +1,16 @@
+Inline - puts CSS inside the code
+Internal - puts CSS inside the HTML file
+External - imports a CSS with a different .css file
+
+Id - Uses #id on CSS
+class - uses .class on CSS
+
+@font-face - imports local fonts, but you can use google api for fonts if available
+
+
+Borders
+
+border-style - the design of the border ig?
+border-width - Thickness of the borders
+border-color - yeah
+border-radius - Circular border or smth

@@ -1,0 +1,20 @@
+#p2 {
+  color: aqua;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.border {
+  background-color: crimson;
+  border-style: dotted;
+  border-width: 3px;
+  border-color: rgb(17, 17, 8);
+  border-radius: 10px;
+}
+
+.border2 {
+  border-bottom: 3px solid red;
+  border-top: 3px dotted blue;
+  border-left: 3px double pink;
+}
