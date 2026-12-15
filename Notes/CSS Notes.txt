@@ -14,3 +14,18 @@ border-style - the design of the border ig?
 border-width - Thickness of the borders
 border-color - yeah
 border-radius - Circular border or smth
+
+Margin - The spaces between the elements
+
+margin auto
+margin left
+margin right
+margin bottom
+marging top
+
+Overflow
+
+Float
+
+Block element - Takes up the whole space/Block
+Inline - Takes up the space needed

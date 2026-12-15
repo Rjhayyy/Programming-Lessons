@@ -18,3 +18,21 @@
   border-top: 3px dotted blue;
   border-left: 3px double pink;
 }
+
+#shadowhead {
+  text-shadow:
+    3px 5px 5px red,
+    -3px -5px 5px blue;
+}
+
+#shadow {
+  width: 100px;
+  height: 100px;
+  background-color: aqua;
+  box-shadow: 10px 10px 5px red;
+}
+
+#margin {
+  margin: 30px;
+  border: 5px solid;
+}
