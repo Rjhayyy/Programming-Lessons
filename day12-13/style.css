@@ -1,8 +1,43 @@
+body {
+  background-image: url(heben.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.navbar ul {
+  list-style-type: none;
+  background-color: gray;
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+.navbar a:hover {
+  background-color: aqua;
+}
+
+.navbar li {
+  float: left;
+}
+
 #p2 {
   color: aqua;
   font-family: Verdana, Tahoma, sans-serif;
   font-size: 50px;
   font-weight: bold;
+}
+
+#p2:hover {
+  color: rgb(51, 219, 17);
 }
 
 .border {
@@ -19,13 +54,7 @@
   border-left: 3px double pink;
 }
 
-#shadowhead {
-  text-shadow:
-    3px 5px 5px red,
-    -3px -5px 5px blue;
-}
-
-#shadow {
+#shadow h1 {
   width: 100px;
   height: 100px;
   background-color: aqua;
@@ -35,4 +64,66 @@
 #margin {
   margin: 30px;
   border: 5px solid;
+}
+
+.pagination {
+  text-align: center;
+}
+
+.pagination a {
+  color: black;
+  text-decoration: none;
+  padding: 5px 10px;
+  display: inline-block;
+}
+
+.pagination a.active {
+  background-color: pink;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.pagination a:hover:not(a.active) {
+  background-color: coral;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.dropdown {
+  display: inline-block;
+}
+
+.dropdown button {
+  background-color: darkgreen;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown a {
+  display: block;
+  color: black;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+
+.dropdown .pages {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 100px;
+  box-shadow: 2px 2px 5px black;
+}
+
+.dropdown:hover .pages {
+  display: block;
+}
+
+.dropdown:hover button {
+  background-color: aqua;
+}
+
+.dropdown a:hover {
+  background-color: brown;
 }

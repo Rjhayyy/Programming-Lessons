@@ -29,3 +29,25 @@ Float
 
 Block element - Takes up the whole space/Block
 Inline - Takes up the space needed
+
+Positions
+
+Relative - Relative to where it should be
+Fixed - Fixed on the viewport
+Absolute - Absolute to the parent class
+Sticky - Based on current scroll position
+Static - Default position on element 
+
+Pseudo Classes
+
+hover - when you hover
+link - the look of an href
+active - when its active
+visited - when a link is visited
+nth-child() - for specific targets
+
+Pseudo Elements
+
+Targets specific part of an element
+
+Pagination - Pages
