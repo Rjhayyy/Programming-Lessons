@@ -51,3 +51,19 @@ Pseudo Elements
 Targets specific part of an element
 
 Pagination - Pages
+
+Website Layout
+Header - Used for Introductory Content
+Navbar - Navigation Bar, Links
+section - For Dependent contents
+Aside - Side contents
+Article - independent contents
+footer - closing contents
+
+FlexBox
+
+display: flex;
+flex-direction - direction of the flex
+justify-content - 
+
+Transformations
