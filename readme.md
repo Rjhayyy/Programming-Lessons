@@ -37,3 +37,6 @@ You can also see how much time I spent each day and the mini projects I've Built
 - Learned Git and GitHub fundamentals.
 - Completed Python programming fundamentals.
 - Built my first independent Python project: Player Statistics Tracker.
+- Completed HTML and CSS Fundamentals
+- Completed Tailwind CSS Fundamentals
+- Built my own Portfolio using HTML, CSS, And Tailwind
